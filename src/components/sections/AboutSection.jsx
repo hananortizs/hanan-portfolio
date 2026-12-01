@@ -16,12 +16,13 @@ const AboutSection = () => {
 
         <div className="max-w-4xl mx-auto text-center mb-12">
           <p className="text-lg text-gray-300 leading-relaxed">
-            Sou apaixonado por arquitetura de sistemas e meu objetivo é
-            desenvolver soluções escaláveis e centradas no usuário. Minha
-            experiência em ambientes críticos de Mainframe (COBOL/JCL) me
-            permite aplicar rigor e eficiência no desenvolvimento Back-end
-            moderno, garantindo integridade e alta performance em todas as
-            entregas.
+            Desenvolvedor Mainframe e COBOL com cerca de 6 anos de experiência
+            em sistemas bancários de larga escala. Atuo na análise e manutenção
+            de programas batch e online, suporte à produção e resolução de
+            incidentes críticos. Experiência com COBOL, JCL, CICS, DB2 e
+            integração via APIs C# / .NET. Projetos paralelos em JavaScript,
+            TypeScript e React, com interesse em automações Python e
+            modernização de plataformas.
           </p>
         </div>
 
